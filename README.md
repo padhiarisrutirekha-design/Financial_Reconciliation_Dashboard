@@ -67,7 +67,7 @@ This Power BI dashboard presents a structured view of financial transaction inte
 
 ## Dashboard Preview
 
-![Dashboard Preview](https://github.com/Dan-Tosan/Financial-Reconciliation-Dashboard/blob/main/final%20dashboard.png)
+![Dashboard Preview](https://github.com/padhiarisrutirekha-design/Financial_Reconciliation_Dashboard/blob/main/Financial_Reconciliation_Dashboard.png)
 
 ---
 
